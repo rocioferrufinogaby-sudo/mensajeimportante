@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi personita especial❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background: linear-gradient(to bottom, #ff758c, #ff7eb3);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Arial, sans-serif;
+    overflow:hidden;
+}
+
+/* Pantalla del corazón */
+#inicio{
+    text-align:center;
+    color:white;
+}
+
+.corazon{
+    font-size:120px;
+    cursor:pointer;
+    animation: latir 1s infinite;
+    transition: transform 0.3s;
+}
+
+.corazon:hover{
+    transform: scale(1.2);
+}
+
+@keyframes latir{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+.texto{
+    font-size:22px;
+    margin-top:15px;
+}
+
+/* Mensaje oculto */
+#mensaje{
+    display:none;
+    text-align:center;
+    background: rgba(255,255,255,0.2);
+    padding:35px;
+    border-radius:25px;
+    width:80%;
+    max-width:500px;
+    color:white;
+    backdrop-filter: blur(10px);
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    font-size:35px;
+}
+
+p{
+    font-size:20px;
+    line-height:1.7;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Corazón inicial -->
+<div id="inicio">
+    <div class="corazon" onclick="mostrarMensaje()">
+        ❤️
+    </div>
+    <div class="texto">
+        Toca mi corazón ❤️
+    </div>
+</div>
+
+<!-- Mensaje escondido -->
+<div id="mensaje">
+    <h1>Para Ti Mi Amor ❤️</h1>
+
+    <p>
+        Quiero que sepas algo muy importante... ❤️ <br><br>
+        Te quiero muchísimo, más de lo que las palabras pueden explicar. 
+        Gracias por estar, por cada sonrisa, por cada momento compartido.
+        Incluso por los malos ratos porque juntos estamos aprendiendo a 
+        salir adelante. 
+        Eres alguien demasiado especial para mí y solo quiero seguir caminando contigo,
+        a pasitos de tortuga y con mucho amor y esfuerzo. 🐢❤️
+        porque contigo hasta los días simples se sienten bonitos. 😘💋
+    </p>
+</div>
+
+<script>
+function mostrarMensaje(){
+    document.getElementById("inicio").style.display = "none";
+    document.getElementById("mensaje").style.display = "block";
+}
+</script>
+
+</body>
+</html>
